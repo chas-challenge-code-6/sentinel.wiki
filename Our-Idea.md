@@ -1,7 +1,3 @@
-Here is the English translation of your **Project Sentinel** document:
-
----
-
 # **Project Sentinel – Smart Workplace Sensor for High-Risk Professions**
 
 ## **Introduction**
