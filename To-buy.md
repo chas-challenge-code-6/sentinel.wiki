@@ -1,6 +1,7 @@
 ### ESP32
 * - [ ] [ESP32-Full size](https://www.electrokit.com/arduino-nano-esp32-with-headers)
 * - [ ] [ESP32-Mini](https://www.electrokit.com/utvecklingskort-esp32-s3)
+* - [ ] [ESP32-LTE](https://www.amazon.se/LILYGO-T-SIM7000G-ESP32-WROVER-B-solladdning-utvecklingskort/dp/B099RQ7BSR?dib=eyJ2IjoiMSJ9.sPaZqT1qifJ_UyhE-IlCbbyrpFvAT7HMDb8yOJDHRElk7d4B56Y51ThMWt13zVVm1daZhXxh9tJX3EBSLUVm4LLKCJ3HRkHtAUWbv1W70hKZUP1531J2UH83fBB8JCiGpRcpRGtr6hqjMZ9z9h8wK2SIWX1OMctrGWcncJ_oin1TCzh0mgrDGK7Vld7EFHzh8ZI8oAciLDMZs_pVkb2Stgqw5fQxWcpyvTkyabPFWTJEUZSm8cc9clsDX2Xr5Mcb5sq4cuKG66a1P0_Ht206mY1Wiu1U0pg9z3LwcfETBCxs4hyiTXmVZ3uMjpzHZLjAUB9j-m4ygBD7INofUm51uVhrfdjMjOgYfJVkHBGuf7oP6KAT5tgFoOEkpXkq-N2cKRm8rO3u1yPlGmVH-QtRzTxd4uV3Bz5CXcqxRELJi6qYzNzExqk_6G_cYV2O1Y1M.UDrvayisUFMewBmlBpHmb9bdWj_rdq4IvNqPVjFTht4&dib_tag=se&keywords=esp32+lte&qid=1742294623&sr=8-4)
 
 ### Heart-rate monitor
 * - [ ] [Module](https://www.amazon.se/dp/B08216YR9H?ref=cm_sw_r_cso_cp_apan_dp_K3AH2GPGYBPFBG8SPW61&ref_=cm_sw_r_cso_cp_apan_dp_K3AH2GPGYBPFBG8SPW61&social_share=cm_sw_r_cso_cp_apan_dp_K3AH2GPGYBPFBG8SPW61)
