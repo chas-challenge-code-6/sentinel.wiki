@@ -16,8 +16,8 @@
 ## Classes & Structs
 | Guideline | Example | 
 | --- | --- |
-| Classes - PascalCase | class MyClass <br> { <br> <pre>//This is what is means </pre>} |
+| Classes - PascalCase | class MyClass <br> { <br> <pre>//This is what is means </pre>}; |
 | Class instance - PascalCase | MyClass Myclass; |
-| Structs - PascalCase | struct MyStruct <br> { <br> <pre>//This is what is means </pre>} |
+| Structs - PascalCase | struct MyStruct <br> { <br> <pre>//This is what is means </pre>}; |
 | Struct instance - PascalCase | MyStruct MyStruct; |
  
