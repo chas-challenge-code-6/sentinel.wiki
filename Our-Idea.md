@@ -18,6 +18,8 @@ Project Sentinel provides a wearable workplace sensor connected to a platform fo
 ✅ **Integration with Safety Systems** – Compatible with existing workplace safety systems.  
 ✅ **User-Friendly Mobile App** – A clear and intuitive interface for monitoring and reporting.
 
+## _Add the user guide here_
+
 ## **Technology – Smart Sensors and Data Analysis**
 To create a comprehensive safety solution, Project Sentinel integrates multiple advanced sensors and analysis tools:
 
